@@ -6,7 +6,7 @@
 
 Signal Pirates is a two-host podcast from DarkCode Labs and haKC Radio. Each edition follows one question from the first signal to the evidence behind it. Expect primary sources, a useful build or measurement you can try, and a clear account of what is still unknown.
 
-[Interactive listening room](https://signalpirates.com/) · [Signal Pirates on YouTube](https://www.youtube.com/playlist?list=PLcsvcy4yXo-k) · [Archive updates](https://github.com/darkcodelabs/SignalPiratesShow/commits/main.atom)
+[Interactive listening room](https://signalpirates.com/) · [Signal Pirates on YouTube](https://www.youtube.com/playlist?list=PLcsvcy4yXo-k) · [YouTube Music](https://music.youtube.com/playlist?list=PLcsvcy4yXo-k) · [Archive updates](https://github.com/darkcodelabs/SignalPiratesShow/commits/main.atom)
 
 ## Episode archive
 
