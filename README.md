@@ -12,9 +12,7 @@ Signal Pirates is a two-host podcast from DarkCode Labs and haKC Radio. Each edi
 
 <!-- episodes:start -->
 
-## Episode archive
-
-- [What should builders measure before trusting a local agent stack?](episodes/2026-12-15-signal-pirates/README.md) (2026-12-15)
+The December 15 edition has been withdrawn pending review. No episodes are currently published.
 
 <!-- episodes:end -->
 
