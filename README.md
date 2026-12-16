@@ -14,7 +14,6 @@ Signal Pirates is a two-host podcast from DarkCode Labs and haKC Radio. Each edi
 
 ## Episode archive
 
-- [A Phone Bot Checked Too Late. Who Uses the SerDia Updater?](episodes/2026-12-15-signal-pirates-multi/README.md) (2026-12-15)
 
 <!-- episodes:end -->
 
