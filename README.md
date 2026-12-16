@@ -40,6 +40,8 @@ Ask your client to call `search` with `{"query":"hardware","limit":5}`. Use an I
 
 ### Listen and follow
 
+[Connect your AI to Signal Pirates](https://signalpirates.com/connect/) for the server address and step-by-step ChatGPT setup.
+
 Ask your AI to play the latest Signal Pirates or a numbered episode. The `play_episode` tool accepts an empty object for the latest air date or `{"episode_number":2}` for Episode 2. Tap Play in a compatible MCP Apps client. The card includes chapter links and a direct YouTube link if your client blocks the embedded player.
 
 To follow future releases in a client that supports polling, ask it to call `follow_releases` once with `{}` and save `latest_cursor` on your device. Later, call it with that cursor, process each page, and save `next_cursor`. A corrected video keeps its episode number. Notification delivery and background checks depend on your client. You can also read the [public release feed](https://signalpirates.com/releases.json).
