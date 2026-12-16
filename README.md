@@ -14,6 +14,7 @@ Signal Pirates is a two-host podcast from DarkCode Labs and haKC Radio. Each edi
 
 ## Episode archive
 
+- [Signal Pirates: Tracking Targets, Mineral Sensors, and Agent Workflows](episodes/2026-12-16-signal-pirates-multi/README.md) (2026-12-16)
 - [Can a Robot Arm Learn in Minutes? Six Stories From the Workbench](episodes/2026-12-15-signal-pirates-rundown/README.md) (2026-12-15)
 
 <!-- episodes:end -->
