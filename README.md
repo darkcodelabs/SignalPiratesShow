@@ -38,6 +38,12 @@ url = "https://mcp.signalpirates.com/mcp"
 
 Ask your client to call `search` with `{"query":"hardware","limit":5}`. Use an ID from the results with `edition` for the complete record or `citations` for its sources. You can also compare editions, find build picks, check the watchlist, and trace corrections. A search of an empty archive returns zero matches.
 
+### Listen and follow
+
+Ask your AI to play the latest Signal Pirates or a numbered episode. The `play_episode` tool accepts an empty object for the latest air date or `{"episode_number":2}` for Episode 2. Tap Play in a compatible MCP Apps client. The card includes chapter links and a direct YouTube link if your client blocks the embedded player.
+
+To follow future releases in a client that supports polling, ask it to call `follow_releases` once with `{}` and save `latest_cursor` on your device. Later, call it with that cursor, process each page, and save `next_cursor`. A corrected video keeps its episode number. Notification delivery and background checks depend on your client. You can also read the [public release feed](https://signalpirates.com/releases.json).
+
 ## Sources and corrections
 
 The agenda lists the subjects. Each topic has a measured skip point, linked sources, a practical idea and a research prompt. Watchlist records what to revisit.
