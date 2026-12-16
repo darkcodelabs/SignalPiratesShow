@@ -1,6 +1,6 @@
 {
   "id": "2026-12-15-signal-pirates-rundown",
-  "title": "Can a Robot Arm Learn in Minutes? Six Stories From the Workbench",
+  "title": "Episode 1: Can a Robot Arm Learn in Minutes? Six Stories From the Workbench",
   "date": "2026-12-15",
   "question": "How are rapid update loops, clinical partnerships, physics solvers, audit layers, local caches, and supply-chain attacks reshaping deployment safeguards?",
   "citations": [
@@ -451,5 +451,6 @@
     "Tactical: What small, reversible check would test the practical claim?",
     "Adversarial: Which reported risks apply to the stated threat model?",
     "Defense: How could a defender verify that a control works?"
-  ]
+  ],
+  "episode_number": 1
 }

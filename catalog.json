@@ -1,14 +1,16 @@
 [
   {
     "id": "2026-12-15-signal-pirates-rundown",
-    "title": "Can a Robot Arm Learn in Minutes? Six Stories From the Workbench",
+    "title": "Episode 1: Can a Robot Arm Learn in Minutes? Six Stories From the Workbench",
     "date": "2026-12-15",
-    "youtube_id": "29vl81PodPg"
+    "youtube_id": "29vl81PodPg",
+    "episode_number": 1
   },
   {
     "id": "2026-12-16-signal-pirates-multi",
-    "title": "Signal Pirates: Tracking Targets, Mineral Sensors, and Agent Workflows",
+    "title": "Episode 2: Tracking Targets, Mineral Sensors, and Agent Workflows",
     "date": "2026-12-16",
-    "youtube_id": "5CtIy-nEulA"
+    "youtube_id": "5CtIy-nEulA",
+    "episode_number": 2
   }
 ]

@@ -1,6 +1,6 @@
 {
   "id": "2026-12-16-signal-pirates-multi",
-  "title": "Signal Pirates: Tracking Targets, Mineral Sensors, and Agent Workflows",
+  "title": "Episode 2: Tracking Targets, Mineral Sensors, and Agent Workflows",
   "date": "2026-12-16",
   "question": "How do recent developments in mineral track detection, agentic video segmentation, enterprise agent adoption, and local runtime updates reshape technical workflows?",
   "citations": [
@@ -332,5 +332,6 @@
     "Tactical: What small, reversible check would test the practical claim?",
     "Adversarial: Which reported risks apply to the stated threat model?",
     "Defense: How could a defender verify that a control works?"
-  ]
+  ],
+  "episode_number": 2
 }

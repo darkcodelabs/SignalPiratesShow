@@ -1,4 +1,4 @@
-# Signal Pirates: Tracking Targets, Mineral Sensors, and Agent Workflows
+# Episode 2: Tracking Targets, Mineral Sensors, and Agent Workflows
 
 2026-12-16
 

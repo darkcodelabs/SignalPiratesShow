@@ -8,18 +8,16 @@ Signal Pirates is a two-host podcast from DarkCode Labs and haKC Radio. Each edi
 
 [Interactive listening room](https://signalpirates.com/) · [Signal Pirates on YouTube](https://www.youtube.com/playlist?list=PLcsvcy4yXo-k) · [YouTube Music](https://music.youtube.com/playlist?list=PLcsvcy4yXo-k) · [Archive updates](https://github.com/darkcodelabs/SignalPiratesShow/commits/main.atom)
 
-## Episode archive
-
 <!-- episodes:start -->
 
 ## Episode archive
 
-- [Signal Pirates: Tracking Targets, Mineral Sensors, and Agent Workflows](episodes/2026-12-16-signal-pirates-multi/README.md) (2026-12-16)
-- [Can a Robot Arm Learn in Minutes? Six Stories From the Workbench](episodes/2026-12-15-signal-pirates-rundown/README.md) (2026-12-15)
+- [Episode 2: Tracking Targets, Mineral Sensors, and Agent Workflows](episodes/2026-12-16-signal-pirates-multi/README.md) (2026-12-16)
+- [Episode 1: Can a Robot Arm Learn in Minutes? Six Stories From the Workbench](episodes/2026-12-15-signal-pirates-rundown/README.md) (2026-12-15)
 
 <!-- episodes:end -->
 
-The [machine-readable catalog](catalog.json) lists every published edition. The listening room links each episode to its chapters, source cards, transcript when reviewed, and dated corrections. Select a chapter to seek, or open **Ask the Show** to search published evidence and explore six research lenses while playback continues.
+The [machine-readable catalog](catalog.json) lists every published edition. Each show has a permanent episode number. For example, call the MCP tool `edition` with `{"episode_number": 2}` for Episode 2 and its source notes. The listening room links each episode to its chapters, source cards, transcript when reviewed, and dated corrections. Select a chapter to seek, or open **Ask the Show** to search published evidence and explore six research lenses while playback continues.
 
 ## Take an episode into your own research
 

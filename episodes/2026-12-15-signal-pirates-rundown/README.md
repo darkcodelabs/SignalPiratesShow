@@ -1,4 +1,4 @@
-# Can a Robot Arm Learn in Minutes? Six Stories From the Workbench
+# Episode 1: Can a Robot Arm Learn in Minutes? Six Stories From the Workbench
 
 2026-12-15
 
