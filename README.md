@@ -4,7 +4,7 @@
 
 **Bleeding-edge AI, hardware hacking, rogue electronics**
 
-Signal Pirates is a two-host podcast from DarkCode Labs and haKC Radio. Each edition follows one question from the first signal to the evidence behind it. Expect primary sources, a useful build or measurement you can try, and a clear account of what is still unknown.
+Signal Pirates is a two-host podcast from DarkCode Labs and haKC Radio. Each edition opens with the lineup, then gives every subject its own chapter, sources and a practical idea. New episodes daily at 6:00 AM Central, including weekends. Expect primary sources, a useful build or measurement you can try, and a clear account of what is still unknown.
 
 [Interactive listening room](https://signalpirates.com/) · [Signal Pirates on YouTube](https://www.youtube.com/playlist?list=PLcsvcy4yXo-k) · [YouTube Music](https://music.youtube.com/playlist?list=PLcsvcy4yXo-k) · [Archive updates](https://github.com/darkcodelabs/SignalPiratesShow/commits/main.atom)
 
@@ -12,7 +12,9 @@ Signal Pirates is a two-host podcast from DarkCode Labs and haKC Radio. Each edi
 
 <!-- episodes:start -->
 
-The December 15 edition has been withdrawn pending review. No episodes are currently published.
+## Episode archive
+
+- [A Phone Bot Checked Too Late. Who Uses the SerDia Updater?](episodes/2026-12-15-signal-pirates-multi/README.md) (2026-12-15)
 
 <!-- episodes:end -->
 
@@ -24,7 +26,7 @@ Open an episode folder and download its `README.md`, or choose **Copy full notes
 
 Paste the notes into your AI client with this question:
 
-> Which claim most affects the answer to the episode's central question? Quote its evidence, give the source ID and chapter time where available, distinguish the hosts' interpretation, and name one observation that could change the conclusion.
+> Pick one subject. Which claim most affects the decision a listener could make? Quote its evidence, give the source ID and chapter time where available, distinguish the hosts' interpretation, and name one observation that could change the conclusion.
 
 ## Connect an MCP client
 
@@ -39,7 +41,7 @@ Ask your client to call `search` with `{"query":"hardware","limit":5}`. Use an I
 
 ## Sources and corrections
 
-Intercept introduces the question. Signal Intelligence checks the reporting, Below Deck examines the mechanism, and Workbench turns it into a practical test. Watchlist records what to check next. Dead Reckoning revisits earlier conclusions when evidence changes.
+The agenda lists the subjects. Each topic has a measured skip point, linked sources, a practical idea and a research prompt. Watchlist records what to revisit.
 
 Published notes distinguish sourced facts from interpretation and link claims to their sources. Corrections carry a date and a link to the affected episode. To suggest a correction, include the episode ID, the claim, and a primary source in a [repository issue](https://github.com/darkcodelabs/SignalPiratesShow/issues).
 
