@@ -1,7 +1,9 @@
 {
   "id": "2026-12-15-signal-pirates-multi",
   "status": "withdrawn",
-  "youtube_id": "kWcme1kD-ok",
   "reason": "Owner requested withdrawal",
-  "republish": false
+  "republish": false,
+  "corrections": [
+    "Recording withdrawn by the owner. A replacement recording is in preparation. Sources and permanent episode identity remain available."
+  ]
 }

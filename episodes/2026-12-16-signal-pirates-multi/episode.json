@@ -71,7 +71,9 @@
     "Long-term tracking benchmarks testing whether agentic memory systems remain robust over multi-hour video streams. [S2]",
     "Enterprise security and governance standards addressing autonomous agentic execution in software repositories and enterprise databases. [S3]"
   ],
-  "corrections": [],
+  "corrections": [
+    "Recording withdrawn by the owner. A replacement recording is in preparation. Sources and permanent episode identity remain available."
+  ],
   "chapters": [
     {
       "title": "Intro",
@@ -324,7 +326,6 @@
       "text": "We'll see if those agent scratchpads hold up when longer videos test memory limits. The notes are at Signal Pirates dot com. Talk soon."
     }
   ],
-  "youtube_id": "5CtIy-nEulA",
   "prompts": [
     "Academic: Which result could an independent team reproduce?",
     "Operational: Which dependencies and versions affect deployment?",

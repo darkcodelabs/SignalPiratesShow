@@ -100,7 +100,9 @@
     "Workstation performance benchmarks comparing cold and warm replay latencies under local conversation paging. [S5]",
     "Dated vendor bulletins detailing verified hashes and indicators for the SerDia diagnostic updater. [S6]"
   ],
-  "corrections": [],
+  "corrections": [
+    "Recording withdrawn by the owner. A replacement recording is in preparation. Sources and permanent episode identity remain available."
+  ],
   "chapters": [
     {
       "title": "Intro",
@@ -443,7 +445,6 @@
       "text": "Visit Signal Pirates dot com for the notes. Talk soon."
     }
   ],
-  "youtube_id": "29vl81PodPg",
   "prompts": [
     "Academic: Which result could an independent team reproduce?",
     "Operational: Which dependencies and versions affect deployment?",

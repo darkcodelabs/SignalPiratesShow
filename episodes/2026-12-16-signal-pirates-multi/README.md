@@ -1,3 +1,5 @@
+Recording withdrawn by the owner. A replacement recording is in preparation.
+
 # Episode 2: Tracking Targets, Mineral Sensors, and Agent Workflows
 
 2026-12-16
@@ -6,7 +8,7 @@ How do recent developments in mineral track detection, agentic video segmentatio
 
 [Signal Pirates on YouTube](https://www.youtube.com/playlist?list=PLcsvcy4yXo-k)
 
-[Watch the full episode](https://www.youtube.com/watch?v=5CtIy-nEulA) | [Interactive chapters and sources](https://signalpirates.com/episodes/2026-12-16-signal-pirates-multi/)
+[Watch the full episode](/) | [Interactive chapters and sources](https://signalpirates.com/episodes/2026-12-16-signal-pirates-multi/)
 
 Skip intro: 00:20 (20 seconds). The fresh edition begins at this measured boundary.
 

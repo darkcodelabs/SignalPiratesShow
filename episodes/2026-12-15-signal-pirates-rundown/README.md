@@ -1,3 +1,5 @@
+Recording withdrawn by the owner. A replacement recording is in preparation.
+
 # Episode 1: Can a Robot Arm Learn in Minutes? Six Stories From the Workbench
 
 2026-12-15
@@ -6,7 +8,7 @@ How are rapid update loops, clinical partnerships, physics solvers, audit layers
 
 [Signal Pirates on YouTube](https://www.youtube.com/playlist?list=PLcsvcy4yXo-k)
 
-[Watch the full episode](https://www.youtube.com/watch?v=29vl81PodPg) | [Interactive chapters and sources](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/)
+[Watch the full episode](/) | [Interactive chapters and sources](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/)
 
 Skip intro: 00:20 (20 seconds). The fresh edition begins at this measured boundary.
 
