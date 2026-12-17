@@ -20,5 +20,21 @@
       "source_cutoff_at": "2026-12-15T05:00:00-06:00",
       "notice": "Historical reconstruction published late. The edition date labels the original source window, not an airing at 06:00."
     }
+  },
+  {
+    "id": "2026-12-14-signal-pirates-multi",
+    "title": "Episode 3: Systems, Stacks, and Shared Busses",
+    "date": "2026-12-14",
+    "youtube_id": "Us94prPpwcU",
+    "episode_number": 3,
+    "publication": {
+      "published_at": "2026-12-17T02:48:46.736923+00:00",
+      "late": true
+    },
+    "reconstruction": {
+      "edition_date": "2026-12-14",
+      "source_cutoff_at": "2026-12-14T05:00:00-06:00",
+      "notice": "Historical reconstruction published late. The edition date labels the original source window, not an airing at 06:00."
+    }
   }
 ]

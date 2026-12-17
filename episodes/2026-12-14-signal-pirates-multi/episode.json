@@ -1,0 +1,670 @@
+{
+  "id": "2026-12-14-signal-pirates-multi",
+  "title": "Episode 3: Systems, Stacks, and Shared Busses",
+  "date": "2026-12-14",
+  "question": "What happens when our assumptions about silent defaults and shared hardware collide with field realities?",
+  "citations": [
+    {
+      "id": "S1",
+      "title": "ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers | Infrawatch",
+      "date": "2026-12-11",
+      "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+      "kind": "original_research",
+      "locator": "CSS meta[name=\"description\"], meta[property=\"og:description\"], p (retained public-impact paragraphs); document https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    },
+    {
+      "id": "S2",
+      "title": "US Department of Labor issues statement on cyber incident targeting state unemployment insurance systems",
+      "date": "2026-12-11",
+      "url": "https://www.dol.gov/index.php/newsroom/releases/osec/osec20261211-0",
+      "kind": "agency_notice",
+      "locator": "CSS meta[name=\"description\"], meta[property=\"og:description\"], p (retained public-impact paragraphs); document https://www.dol.gov/index.php/newsroom/releases/osec/osec20261211-0"
+    },
+    {
+      "id": "S3",
+      "title": "Why getting a download right can mean starting over",
+      "date": "2026-12-12",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
+      "kind": "release",
+      "locator": "JSON Pointer /body",
+      "evidence_url": "https://api.github.com/repos/astral-sh/uv/releases/tags/0.13.15"
+    },
+    {
+      "id": "S4",
+      "title": "A Vite entry on the known exploited list",
+      "date": "2026-12-12",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/1f882a9b12d36d6d3d0d29e6b0a02ddba7b501cb/known_exploited_vulnerabilities.json",
+      "kind": "commit",
+      "locator": "JSON Pointer /vulnerabilities/0"
+    },
+    {
+      "id": "S5",
+      "title": "Why asking a radio about its battery can make it look dead",
+      "date": "2026-12-14",
+      "url": "https://github.com/meshtastic/firmware/commit/ca22ccb31a82adc0a566f3bddb49dd9388093d86",
+      "kind": "merged",
+      "locator": "JSON Pointer /commit/message",
+      "evidence_url": "https://api.github.com/repos/Meshtastic/firmware/commits/ca22ccb31a82adc0a566f3bddb49dd9388093d86"
+    },
+    {
+      "id": "S6",
+      "title": "When a USB write only gets half the message across",
+      "date": "2026-12-14",
+      "url": "https://github.com/esphome/esphome/releases/tag/2026.12.0b4",
+      "kind": "prerelease",
+      "locator": "JSON Pointer /body",
+      "evidence_url": "https://api.github.com/repos/esphome/esphome/releases/tags/2026.12.0b4"
+    },
+    {
+      "id": "S7",
+      "title": "The backlight wakes up. The screen does not.",
+      "date": "2026-12-13",
+      "url": "https://github.com/meshtastic/firmware/commit/1f8948fa6335ab7eb4ed2db694b67d8df8d3a3af",
+      "kind": "merged",
+      "locator": "JSON Pointer /commit/message",
+      "evidence_url": "https://api.github.com/repos/meshtastic/firmware/commits/1f8948fa6335ab7eb4ed2db694b67d8df8d3a3af"
+    },
+    {
+      "id": "S8",
+      "title": "Linux 7.4 reached rc7",
+      "date": "2026-12-13",
+      "url": "https://github.com/torvalds/linux/commit/0c2bc7e77f8a46125d6da37a048612fe7dd4be24",
+      "kind": "commit",
+      "locator": "JSON Pointer /commit/message",
+      "evidence_url": "https://api.github.com/repos/torvalds/linux/commits/0c2bc7e77f8a46125d6da37a048612fe7dd4be24"
+    }
+  ],
+  "facts": [
+    "Infrawatch reported eighty-one compromised U.S. government servers identified in under thirteen hours across ten state agencies and forty-five local bodies. [S1]",
+    "The U.S. Department of Labor stated that cyberattacks targeted state-administered unemployment insurance systems and that no federal cyber infrastructure was compromised. [S2]",
+    "Astral's uv 0.13.15 restarts interrupted wheel downloads from the beginning if the original ETag is weak, missing, or altered. [S3]",
+    "CISA added Vite vulnerability CVE-2026-140097 to the Known Exploited Vulnerabilities catalog on December 11, 2026. [S4]",
+    "In Meshtastic commit ca22ccb, a telemetry request with no fields set is no longer stored as the sender's own device metrics. [S5]",
+    "ESPHome 2026.12.0b4 resolved truncated Improv responses over ESP32 USB CDC. [S6]",
+    "In Meshtastic commit 1f8948, a field log showed expander reads and writes failing from boot with ESP_ERR_TIMEOUT on the SenseCAP Indicator. [S7]",
+    "The SenseCAP Indicator's TCA9535 IO expander carries the ST7701 chip select and reset lines as well as the SX1262 chip select, reset, BUSY, and IRQ lines. [S7]",
+    "Linus Torvalds tagged Linux 7.4-rc7 on December 13, 2026. [S8]"
+  ],
+  "analysis": [
+    "Infrawatch recommends checking that an IIS server behind a web application firewall receives public web traffic only through that firewall. [S1]",
+    "Because state workforce agencies operate independently, federal involvement remains limited to technical support and criminal investigation without indicating federal system breach. [S2]",
+    "Treating weak ETags as sufficient validators for byte-range download resumption risks assembling corrupt wheel binaries from differing server responses. [S3]",
+    "Adding a tool to the CISA catalog prompts immediate review of whether development-oriented servers are inadvertently reachable over untrusted networks. [S4]",
+    "Failing to separate schema structure from data presence can cause empty query payloads to overwrite valid sensor telemetry in memory. [S5]",
+    "Sharing a USB CDC channel across loggers and protocol handlers requires bounded draining to avoid dropped frame fragments. [S6]",
+    "Running two independent I2C bus masters on the same physical bus causes collision timeouts that leave hardware expanders and downstream display resets unresponsive. [S7]",
+    "Late-stage release candidates signal an essential phase for testing core platform stability rather than introducing feature changes. [S8]"
+  ],
+  "actions": [
+    "Patch Windows Server systems, disable unused IIS features, and restrict IIS server ingress exclusively to trusted web application firewalls. [S1]",
+    "Monitor official state workforce agency advisories and technical resources on Unemployment.gov for updates regarding service stability. [S2]",
+    "Upgrade to uv 0.13.15 to ensure safe wheel validation and proper scoping of insecure host publishing flags. [S3]",
+    "Review Vite deployments against vendor guidance to identify mitigations and restrict public internet accessibility. [S4]",
+    "Update Meshtastic nodes once telemetry request filtering is incorporated into stable release builds. [S5]",
+    "Benchmark ESPHome prerelease 2026.12.0b4 on non-production test devices to evaluate serial provisioning stability. [S6]",
+    "Apply bus locking firmware updates for SenseCAP Indicator devices to prevent sleep/wake lockups caused by shared I2C and SPI lines. [S7]",
+    "Execute automated regression and power cycle suites on spare testbeds using Linux 7.4-rc7. [S8]"
+  ],
+  "open_questions": [
+    "What specific remote exploitation vector was utilized in the NemesIIS campaign against IIS endpoints?",
+    "Which specific state unemployment agencies experienced operational interruptions during the reported incident?",
+    "How frequently did partial wheel downloads fail silent integrity checks prior to uv 0.13.15?",
+    "What specific deployment scenarios leave Vite development servers vulnerable to remote exploitation under CVE-2026-140097?",
+    "Will future Meshtastic revisions separate telemetry query types from data structures at the schema level?",
+    "Does ESPHome 2026.12.0b4 resolve all USB CDC buffer stalls under heavy continuous logging loads?",
+    "What proportion of deployed SenseCAP Indicator units experienced bus timeout lockups in the field?",
+    "Are any unresolved driver regressions blocking the final Linux 7.4 release window?"
+  ],
+  "topics": [
+    "Microsoft IIS",
+    "uv",
+    "Vite",
+    "Meshtastic",
+    "ESPHome",
+    "Linux",
+    "SenseCAP Indicator"
+  ],
+  "picks": [
+    "Enforce strict WAF-only ingress filtering on all outward-facing IIS deployments. [S1]",
+    "Deploy uv 0.13.15 across continuous integration pipelines to guarantee clean wheel artifact caching. [S3]",
+    "Lock and synchronize all multi-peripheral I2C transactions through unified bus drivers on embedded Linux and RTOS devices. [S7]"
+  ],
+  "watchlist": [
+    "Follow-up bulletins from state workforce agencies regarding service availability and investigation results. [S2]",
+    "Vendor advisories and public patch releases related to Vite CVE-2026-140097. [S4]",
+    "General availability announcement and final changelog for the Linux 7.4 release. [S8]"
+  ],
+  "corrections": [],
+  "episode_number": 3,
+  "chapters": [
+    {
+      "title": "Intro",
+      "section": "Intro",
+      "start": 0,
+      "end": 20,
+      "source_ids": []
+    },
+    {
+      "title": "What is on the bench today?",
+      "section": "Agenda",
+      "start": 20,
+      "end": 53.079,
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ]
+    },
+    {
+      "title": "How did eighty-one government IIS servers get hit in half a day?",
+      "section": "Topic",
+      "start": 53.079,
+      "end": 125.319,
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "title": "What did the Labor Department actually confirm about state unemployment hacks?",
+      "section": "Topic",
+      "start": 125.319,
+      "end": 186.839,
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "title": "Why does uv throw out a broken wheel download instead of resuming it?",
+      "section": "Topic",
+      "start": 186.839,
+      "end": 269.639,
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "title": "Why is Vite sitting on CISA's known exploited list?",
+      "section": "Topic",
+      "start": 269.639,
+      "end": 326.359,
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "title": "How did asking a mesh radio for its status wipe out its battery reading?",
+      "section": "Topic",
+      "start": 326.359,
+      "end": 431.953,
+      "source_ids": [
+        "S5"
+      ]
+    },
+    {
+      "title": "Why were serial setup logs getting clipped over USB on ESP32?",
+      "section": "Topic",
+      "start": 431.953,
+      "end": 530.293,
+      "source_ids": [
+        "S6"
+      ]
+    },
+    {
+      "title": "Why did the SenseCAP screen stay black while the backlight turned on?",
+      "section": "Topic",
+      "start": 530.293,
+      "end": 607.808,
+      "source_ids": [
+        "S7"
+      ]
+    },
+    {
+      "title": "What should kernel testers run as Linux 7.4 hits rc7?",
+      "section": "Topic",
+      "start": 607.808,
+      "end": 658.208,
+      "source_ids": [
+        "S8"
+      ]
+    },
+    {
+      "title": "Where should teams focus their checks this week?",
+      "section": "Watchlist",
+      "start": 658.208,
+      "end": 682.018,
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ]
+    }
+  ],
+  "intro_end_seconds": 20,
+  "subjects": [
+    {
+      "id": "subject-373831633fc3",
+      "title": "How did eighty-one government IIS servers get hit in half a day?",
+      "chapter_index": 2,
+      "source_ids": [
+        "S1"
+      ],
+      "idea": "Audit internet-facing IIS servers, apply pending operating system updates, remove unnecessary features, and enforce ingress strictly through a web application firewall.",
+      "agent_prompt": "Examine public system logs and firewall configurations for the specified web services. Detail any uncertain or missing perimeter boundaries and verify whether public access is routed exclusively through a WAF without accessing private internal files."
+    },
+    {
+      "id": "subject-744fa11d917d",
+      "title": "What did the Labor Department actually confirm about state unemployment hacks?",
+      "chapter_index": 3,
+      "source_ids": [
+        "S2"
+      ],
+      "idea": "Verify public agency advisories and service health portals for state unemployment infrastructure during federal criminal inquiries.",
+      "agent_prompt": "Review dated official press releases and public portal statuses regarding state unemployment system operations. List reported status indications and any unresolved facts without asserting internal breach scope or private administrative details."
+    },
+    {
+      "id": "subject-0023dd0cfbf5",
+      "title": "Why does uv throw out a broken wheel download instead of resuming it?",
+      "chapter_index": 4,
+      "source_ids": [
+        "S3"
+      ],
+      "idea": "Evaluate package download managers to verify that interrupted file downloads against weak or missing ETags restart cleanly from zero.",
+      "agent_prompt": "Review the package manager release notes and HTTP specification compliance for caching. Identify what evidence distinguishes strong validators from weak ETags in resumed downloads, and highlight any unresolved failure conditions without reading local disk state."
+    },
+    {
+      "id": "subject-93632a1f736c",
+      "title": "Why is Vite sitting on CISA's known exploited list?",
+      "chapter_index": 5,
+      "source_ids": [
+        "S4"
+      ],
+      "idea": "Scan container builds and project dependencies for Vite instances and review vendor mitigation advisories against CISA KEV additions.",
+      "agent_prompt": "Search public repositories and dependency manifests for affected Vite versions. Summarize official vendor guidance and state any uncertainty regarding exposure conditions without claiming access to private build systems."
+    },
+    {
+      "id": "subject-7aa491785f92",
+      "title": "How did asking a mesh radio for its status wipe out its battery reading?",
+      "chapter_index": 6,
+      "source_ids": [
+        "S5"
+      ],
+      "idea": "Ensure telemetry query protocols distinguish an empty request struct from an authentic zero-value measurement in node state stores.",
+      "agent_prompt": "Analyze the protobuf message handler implementation for telemetry requests. Verify how null or unpopulated message fields are differentiated from legitimate zero-value sensor readings, citing commit notes while noting any unverified test coverage."
+    },
+    {
+      "id": "subject-b2eb1e5b56bb",
+      "title": "Why were serial setup logs getting clipped over USB on ESP32?",
+      "chapter_index": 7,
+      "source_ids": [
+        "S6"
+      ],
+      "idea": "Test serial output drivers under partial write conditions to prevent truncation of response buffers during USB CDC communication.",
+      "agent_prompt": "Evaluate the serial logger and provisioning routines in the prerelease notes. Identify how buffer capacity constraints and task loops handle fragmented payloads, noting what testing remains unverified."
+    },
+    {
+      "id": "subject-1631ff30dd56",
+      "title": "Why did the SenseCAP screen stay black while the backlight turned on?",
+      "chapter_index": 8,
+      "source_ids": [
+        "S7"
+      ],
+      "idea": "Enforce unified driver locking across shared I2C and SPI buses to prevent bus timeouts and display sleep/wake failures on composite hardware.",
+      "agent_prompt": "Examine the hardware pinout and driver changes for the touch panel and radio interface. Detail how bus locking resolves timeout errors reported in field logs, and note any unverified fleet adoption metrics."
+    },
+    {
+      "id": "subject-b3e376aab1cf",
+      "title": "What should kernel testers run as Linux 7.4 hits rc7?",
+      "chapter_index": 9,
+      "source_ids": [
+        "S8"
+      ],
+      "idea": "Validate kernel release candidate stability against regression test suites on spare staging hardware ahead of general availability.",
+      "agent_prompt": "Inspect the recent commit logs for the kernel release candidate tag. Identify the scope of stabilization commits and state what hardware testing is required before considering deployment on test hardware."
+    }
+  ],
+  "transcript": [
+    {
+      "start": 0,
+      "end": 4.15,
+      "speaker": "DJ",
+      "text": "Signal Pirates."
+    },
+    {
+      "start": 4.15,
+      "end": 11.091,
+      "speaker": "Carter",
+      "text": "First time here? Welcome. Everybody else, welcome back. I'm Carter. This is Signal Pirates from DarkCode Labs."
+    },
+    {
+      "start": 11.091,
+      "end": 20.0,
+      "speaker": "Abby",
+      "text": "I'm Abby. Every day: AI, hardware hacks, rogue electronics, and something to try. Like and subscribe. Chapters and notes at Signal Pirates dot com."
+    },
+    {
+      "start": 20,
+      "end": 35.639,
+      "speaker": "Carter",
+      "text": "First up today: Infrawatch catching eighty-one government IIS servers compromised in under thirteen hours, the Labor Department stepping in on state unemployment portal attacks, and Astral changing how uv resumes wheel downloads."
+    },
+    {
+      "start": 35.639,
+      "end": 53.079,
+      "speaker": "Abby",
+      "text": "Then we've got Vite in the CISA catalog, Meshtastic battery readings, an ESPHome USB fix, a SenseCAP screen that stayed dark, and a Linux release candidate. First, what does Infrawatch recommend checking on a public IIS server?"
+    },
+    {
+      "start": 53.079,
+      "end": 67.239,
+      "speaker": "Carter",
+      "text": "Infrawatch reported that eighty-one U.S. government servers were compromised in under thirteen hours during a campaign linked to ARTEX exploiting a Microsoft IIS vulnerability known as NemesIIS."
+    },
+    {
+      "start": 67.239,
+      "end": 87.719,
+      "speaker": "Abby",
+      "text": "The findings were shared with CISA and other defenders prior to publication. The targeting touched ten state agencies across ten states, including entities handling trauma care, emergency medical services, and environmental mapping for wildfires and floods, as well as a state legislature and a licensing regulator."
+    },
+    {
+      "start": 87.719,
+      "end": 106.439,
+      "speaker": "Carter",
+      "text": "At the local level, forty-five bodies across twenty-four states were affected, spanning twenty-one cities, eighteen counties, four towns, a village, and a public authority. These systems run public portals for land records, document archives, and employee self-service."
+    },
+    {
+      "start": 106.439,
+      "end": 125.319,
+      "speaker": "Abby",
+      "text": "For administrators managing exposed IIS environments, the immediate recommendation is to ensure Windows Server and hosted applications are patched, disable any unused IIS features, and enforce ingress so public web traffic is routed strictly through a web application firewall."
+    },
+    {
+      "start": 125.319,
+      "end": 139.799,
+      "speaker": "Carter",
+      "text": "Cyberattacks have targeted state-administered unemployment insurance systems, prompting an active criminal investigation led by the U.S. Department of Labor Office of Inspector General alongside federal law enforcement partners."
+    },
+    {
+      "start": 139.799,
+      "end": 156.359,
+      "speaker": "Abby",
+      "text": "The Department of Labor stated that no federal cyber infrastructure has been compromised or made vulnerable. Inspector General Anthony D'Esposito reported that investigators are still working to establish the full scope of these incidents and identify the perpetrators."
+    },
+    {
+      "start": 156.359,
+      "end": 171.159,
+      "speaker": "Carter",
+      "text": "Securing those networks remains the responsibility of individual states, though the federal department is providing technical assistance and cybersecurity resources through the UI Integrity Center and Unemployment.gov."
+    },
+    {
+      "start": 171.159,
+      "end": 186.839,
+      "speaker": "Abby",
+      "text": "Because impacts vary across jurisdictions, individuals and administrators should check their specific state workforce agency advisories and official portal updates directly to verify system status and report any suspicious activity."
+    },
+    {
+      "start": 186.839,
+      "end": 197.159,
+      "speaker": "Abby",
+      "text": "Resuming an interrupted download feels like an obvious win right up until you notice that lowercase W and slash sitting in front of the ETag."
+    },
+    {
+      "start": 197.159,
+      "end": 216.679,
+      "speaker": "Carter",
+      "text": "A weak validator. The spec only promises semantic equivalence, not that byte twelve thousand is the same byte twelve thousand across connections. If a proxy recompressed the stream or shifted an archive offset, sending a range header means you're blindly soldering two incompatible chunks together."
+    },
+    {
+      "start": 216.679,
+      "end": 246.519,
+      "speaker": "Abby",
+      "text": "And with a Python wheel, you usually don't notice until the zip parser hits a garbage checksum at the very end. What caught my eye in uv's 0.13.15 release is how carefully they drew that line: they started accepting weak ETags to revalidate existing cached files without re-downloading them, but if an active wheel download gets cut off and the ETag was weak, missing, or changed, it scraps the partial file and restarts from byte zero."
+    },
+    {
+      "start": 246.519,
+      "end": 269.639,
+      "speaker": "Carter",
+      "text": "Because cache revalidation only asks if the whole thing is still valid, while byte ranges demand absolute continuity. It makes me want to spin up a synthetic test server, simulate a dropped connection halfway through a wheel under a weak ETag, and see which package managers actually restart versus which ones splice the stream and leave you with broken installs."
+    },
+    {
+      "start": 269.639,
+      "end": 284.119,
+      "speaker": "Abby",
+      "text": "CISA added a Vite vulnerability to the Known Exploited catalog on December 11th—CVE-2026-140097. The remediation deadline they set is December 14th."
+    },
+    {
+      "start": 284.119,
+      "end": 296.039,
+      "speaker": "Carter",
+      "text": "A three-day turnaround leaves almost no buffer. Because Vite is so common in frontend toolchains and container build layers, finding every instance is often the hardest part."
+    },
+    {
+      "start": 296.039,
+      "end": 313.079,
+      "speaker": "Abby",
+      "text": "The required action cites Binding Operational Directive 26-04 and forensic triage guidance. It instructs stakeholders to apply vendor mitigations, evaluate internet exposure, and discontinue use if patches or workarounds do not exist."
+    },
+    {
+      "start": 313.079,
+      "end": 326.359,
+      "speaker": "Carter",
+      "text": "The practical move right now is auditing package manifests and running container scans specifically for Vite, then pulling the vendor advisory to verify your running version against their mitigation steps."
+    },
+    {
+      "start": 326.359,
+      "end": 336.839,
+      "speaker": "Carter",
+      "text": "You ping a remote repeater across the ridge to check if its solar panel is keeping up, and the instant you ask, the map says you flatlined at zero percent battery."
+    },
+    {
+      "start": 336.839,
+      "end": 350.359,
+      "speaker": "Abby",
+      "text": "Because you didn't just ask. To the receiving radio, your query arrived as a device metrics packet with zero fields filled in. So it politely saved that empty struct into your slot in its node database."
+    },
+    {
+      "start": 350.359,
+      "end": 359.073,
+      "speaker": "Carter",
+      "text": "Default zeroes across the board. Airtime zero, battery zero. You killed your own status just by being curious."
+    },
+    {
+      "start": 359.073,
+      "end": 373.713,
+      "speaker": "Abby",
+      "text": "And it wasn't just battery stats. In 2.8, querying a node for environment telemetry sent an empty EnvironmentMetrics packet. The receiver stored it, wiped your actual sensor history, and blanked you right off the screen."
+    },
+    {
+      "start": 373.713,
+      "end": 384.593,
+      "speaker": "Carter",
+      "text": "The fix is a sixteen-byte guard checking if the incoming payload is empty before writing it to storage. And that sixteen-byte check immediately broke CI."
+    },
+    {
+      "start": 384.593,
+      "end": 401.153,
+      "speaker": "Abby",
+      "text": "The rak4631 build was sitting at 751,992 bytes against a 752,000-byte budget. Exactly eight bytes of clearance. A two-line safety check pushed it over the edge."
+    },
+    {
+      "start": 401.153,
+      "end": 417.073,
+      "speaker": "Carter",
+      "text": "Even though the app region has forty kilobytes of real flash left before the bootloader starts sweating. But wait—if you just check for an empty struct, what happens when a newer node sends a reading with only some future field you don't recognize yet?"
+    },
+    {
+      "start": 417.073,
+      "end": 431.953,
+      "speaker": "Abby",
+      "text": "That's why they didn't hand-roll field checks. The guard compares the whole variant against the zeroed scratch struct from ProtobufModule. If someone adds a barometer-plus field next year, an older node won't confuse your real reading for a ghost query."
+    },
+    {
+      "start": 431.953,
+      "end": 439.793,
+      "speaker": "Carter",
+      "text": "USB CDC will look you dead in the eye, accept half your payload, and walk away like the transaction succeeded."
+    },
+    {
+      "start": 439.793,
+      "end": 452.193,
+      "speaker": "Abby",
+      "text": "Because write returns the byte count that actually fit into the endpoint FIFO, not a promise. If the driver treats write as all-or-nothing, whatever didn't squeeze in just vanishes."
+    },
+    {
+      "start": 452.193,
+      "end": 469.153,
+      "speaker": "Carter",
+      "text": "Which is exactly what Francesco Pace ran into on ESPHome. Native USB CDC on the ESP32 was truncating Improv serial responses mid-frame, leaving the provisioning host staring at an incomplete packet and timing out."
+    },
+    {
+      "start": 469.153,
+      "end": 485.333,
+      "speaker": "Abby",
+      "text": "It hides during bench testing because hardware UARTs either take the whole small frame into a hardware FIFO or block until it drains. USB CDC depends entirely on the host's polling cadence and endpoint packet boundaries."
+    },
+    {
+      "start": 485.333,
+      "end": 499.173,
+      "speaker": "Carter",
+      "text": "Switch from a CP2102 to an ESP32-S2 with native USB, and suddenly your state machine is getting sliced in half. We need to stop assuming serial transports are atomic."
+    },
+    {
+      "start": 499.173,
+      "end": 508.053,
+      "speaker": "Abby",
+      "text": "We could inject a mock transport into the serial harness that caps every write call to half the requested length, regardless of buffer space."
+    },
+    {
+      "start": 508.053,
+      "end": 520.133,
+      "speaker": "Carter",
+      "text": "A spiteful little shim that forces every single response to split across loop iterations. If the driver drops the tail or corrupts the next packet header, we fail the build right there."
+    },
+    {
+      "start": 520.133,
+      "end": 530.293,
+      "speaker": "Abby",
+      "text": "And if the output driver already tracks an offset and drains the remainder on subsequent passes, the provisioning trace will stay clean even under synthetic host stalls."
+    },
+    {
+      "start": 530.293,
+      "end": 537.333,
+      "speaker": "Carter",
+      "text": "You hit the button on the Indicator, the GPIO backlight lights up, and the screen stays pitch black."
+    },
+    {
+      "start": 537.333,
+      "end": 538.933,
+      "speaker": "Abby",
+      "text": "After an hour?"
+    },
+    {
+      "start": 538.933,
+      "end": 555.278,
+      "speaker": "Carter",
+      "text": "Sometimes an hour, but the field log showed ESP_ERR_TIMEOUT from boot. LovyanGFX polled touch with its own I2C routine on the exact controller Wire was using for the expander."
+    },
+    {
+      "start": 555.278,
+      "end": 562.258,
+      "speaker": "Abby",
+      "text": "The TCA9535 that toggles chip select and reset for both the display and the radio."
+    },
+    {
+      "start": 562.258,
+      "end": 573.228,
+      "speaker": "Carter",
+      "text": "BUSY and IRQ too. And the panel's three-wire command interface shares SCK and MOSI directly with that SX1262."
+    },
+    {
+      "start": 573.228,
+      "end": 579.948,
+      "speaker": "Abby",
+      "text": "So any background LoRa traffic during wake stomps display configuration unless you hold spiLock."
+    },
+    {
+      "start": 579.948,
+      "end": 607.808,
+      "speaker": "Carter",
+      "text": "They routed touch through Wire and held spiLock across sleep and wake. The glass finally lights up reliably, only to reveal every tap is point-mirrored. PR 7660 had moved the 180-degree rotation into the ST7701 init registers instead of setRotation. The display turned, touch never saw it, and swipes have been landing in the opposite corner ever since."
+    },
+    {
+      "start": 607.808,
+      "end": 610.848,
+      "speaker": "Abby",
+      "text": "Seven-point-four just hit rc7."
+    },
+    {
+      "start": 610.848,
+      "end": 616.368,
+      "speaker": "Carter",
+      "text": "Which means Linus wants to believe the tree is quiet right before general availability."
+    },
+    {
+      "start": 616.368,
+      "end": 628.528,
+      "speaker": "Abby",
+      "text": "And right before everyone who skipped the early candidates finally compiles it and starts screaming. I want to pull rc7 onto the spare staging boxes and hammer it with our regression suites."
+    },
+    {
+      "start": 628.528,
+      "end": 634.768,
+      "speaker": "Carter",
+      "text": "If rc7 locks up under real load, you're babysitting serial consoles all evening."
+    },
+    {
+      "start": 634.768,
+      "end": 646.608,
+      "speaker": "Abby",
+      "text": "That's why it goes on the spare hardware. If a regression suite panics the kernel now, we get a clean bisect while rc7 is still the target. If it survives, what would change your mind?"
+    },
+    {
+      "start": 646.608,
+      "end": 658.208,
+      "speaker": "Carter",
+      "text": "Finding zero silent page corruption after a night of storage fuzzing. Do that without throwing a single trace, and I might actually stop treating release candidates like live ordnance."
+    },
+    {
+      "start": 658.208,
+      "end": 669.968,
+      "speaker": "Carter",
+      "text": "To close out: lock your IIS bindings exclusively to your reverse proxy subnet, and make sure nobody left a raw Vite development server exposed on an external IP."
+    },
+    {
+      "start": 669.968,
+      "end": 681.088,
+      "speaker": "Abby",
+      "text": "And on the hardware side, watch out for shared I2C and SPI lines stepping on each other like we saw with the SenseCAP Indicator. The notes are at Signal Pirates dot com."
+    },
+    {
+      "start": 681.088,
+      "end": 682.018,
+      "speaker": "Carter",
+      "text": "Talk soon."
+    }
+  ],
+  "youtube_id": "Us94prPpwcU",
+  "reconstruction": {
+    "edition_date": "2026-12-14",
+    "source_cutoff_at": "2026-12-14T05:00:00-06:00",
+    "notice": "Historical reconstruction published late. The edition date labels the original source window, not an airing at 06:00."
+  },
+  "publication": {
+    "published_at": "2026-12-17T02:48:46.736923+00:00",
+    "late": true
+  },
+  "prompts": [
+    "Academic: Which result could an independent team reproduce?",
+    "Operational: Which dependencies and versions affect deployment?",
+    "Strategic: What new evidence would change the longer-term conclusion?",
+    "Tactical: What small, reversible check would test the practical claim?",
+    "Adversarial: Which reported risks apply to the stated threat model?",
+    "Defense: How could a defender verify that a control works?"
+  ]
+}
