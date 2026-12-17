@@ -1,14 +1,16 @@
-Recording withdrawn by the owner. A replacement recording is in preparation.
-
-# Episode 1: Can a Robot Arm Learn in Minutes? Six Stories From the Workbench
+# Episode 1: Decisions API, Imager Privilege Splits, and Operational Guardrails
 
 2026-12-15
 
-How are rapid update loops, clinical partnerships, physics solvers, audit layers, local caches, and supply-chain attacks reshaping deployment safeguards?
+Published: 2026-12-17T02:39:34.039016+00:00. This is the actual publication timestamp, separate from the original edition date.
+
+Historical reconstruction published late. The edition date labels the original source window, not an airing at 06:00. Original edition date: 2026-12-15.
+
+How do runtime verification, defensive separation, and fast physical solvers change operational risk across autonomous and critical systems?
 
 [Signal Pirates on YouTube](https://www.youtube.com/playlist?list=PLcsvcy4yXo-k)
 
-[Watch the full episode](/) | [Interactive chapters and sources](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/)
+[Watch the full episode](https://www.youtube.com/watch?v=JiZEz6-JBUg) | [Interactive chapters and sources](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/)
 
 Skip intro: 00:20 (20 seconds). The fresh edition begins at this measured boundary.
 
@@ -16,169 +18,185 @@ Skip intro: 00:20 (20 seconds). The fresh edition begins at this measured bounda
 
 - 0:00.000 to 0:20.000 | Intro | Intro | 
 
-- 0:20.000 to 0:46.859 | Agenda | What is on the agenda today? | S1, S2, S3, S4, S5, S6
+- 0:20.000 to 0:55.655 | Agenda | What are we breaking down today? | S1, S2, S3, S4, S5, S6, S7, S8
 
-- 0:46.859 to 1:46.869 | Topic | Can live policy updates teach bimanual robots in minutes? | S1
+- 0:55.655 to 2:49.833 | Topic | Why does step ordering break conversational agent privacy? | S1
 
-- 1:46.869 to 2:40.174 | Topic | What does a decade of screening deployment show about model validation? | S2
+- 2:49.833 to 3:20.553 | Topic | Why did Raspberry Pi Imager kick root out of its interface? | S2
 
-- 2:40.174 to 3:37.541 | Topic | Can embedded differentiable solvers clear transmission bottlenecks? | S3
+- 3:20.553 to 3:48.716 | Topic | How did attackers use an engine diagnostic updater to spread? | S3
 
-- 3:37.541 to 4:23.635 | Topic | Does post-call sequence auditing reliably identify agent policy breaches? | S4
+- 3:48.716 to 5:02.494 | Topic | What does operational containment look like during a nuclear lab incident? | S4
 
-- 4:23.635 to 5:15.773 | Topic | How does conversation paging change local MLX memory management? | S5
+- 5:02.494 to 6:39.614 | Topic | How does conversation paging stop model re-evaluations on Mac? | S5
 
-- 5:15.773 to 6:04.856 | Topic | What inventory steps counter the SerDia diagnostic updater breach? | S6
+- 6:39.614 to 8:39.534 | Topic | Can neural networks untangle power grid bottlenecks in milliseconds? | S6
 
-- 6:04.856 to 6:21.718 | Watchlist | What is on our radar next? | S1, S2, S3, S4, S5, S6
+- 8:39.534 to 10:51.954 | Topic | Can robot arms learn manipulation tasks without offline datasets? | S7
+
+- 10:51.954 to 13:15.474 | Topic | What does a million real-world clinical AI scans teach us? | S8
+
+- 13:15.474 to 13:35.554 | Watchlist | What are we keeping an eye on next? | S1, S2, S3, S4, S5, S6, S7, S8
 
 ## Subjects and agent context
 
-### Can live policy updates teach bimanual robots in minutes?
+### Why does step ordering break conversational agent privacy?
 
-[Listen at 0:46.859](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=46.859). Measured end: 1:46.869.
+[Listen at 0:55.655](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=55.655). Measured end: 2:49.833.
 
 Evidence: S1
 
-Idea: Inspect the authors' published live imitation evaluation in a controlled laboratory setting, comparing parameter requirements without claiming live results.
+Idea: Propose an isolated test measuring whether rule-checking APIs catch out-of-order agent behaviors on synthetic conversation logs.
 
-Agent prompt: Evaluate the preprint Live Imitation by Chelsea Finn and coauthors. Explain the concurrent gradient update mechanism, intervention collection, and weight query deployment mid-episode, detailing the reported 88 to 100 percent success on seven bimanual tasks while noting results are unconfirmed author claims.
+Agent prompt: Evaluate the synthetic dialogue records against specified sequence rules using strict boundary assertions, noting any ambiguous phrasing or uncertain compliance decisions without accessing external corporate systems.
 
-- Chelsea Finn and coauthors report live imitation updates policy weights concurrently with intervention collection and deploys new weights at every policy query. [S1]
+- Ollive AI reported that its system built with OpenAI's Decisions API achieved 8% higher accuracy in a customer pilot comparing rule evaluations against the customer's internal baseline. [S1]
 
-- The live imitation preprint reports reaching 88 to 100 percent success on seven bimanual tasks in 17 to 40 minutes from robot power-on. [S1]
+### Why did Raspberry Pi Imager kick root out of its interface?
 
-### What does a decade of screening deployment show about model validation?
-
-[Listen at 1:46.869](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=106.869). Measured end: 2:40.174.
+[Listen at 2:49.833](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=169.833). Measured end: 3:20.553.
 
 Evidence: S2
 
-Idea: Conduct a nonclinical documentation audit of published validation metrics for medical foundation models without accessing patient archives or modifying clinical workflows.
+Idea: Inspect desktop utility deployment profiles to verify that disk-writing operations isolate privileged tasks into dedicated helper binaries.
 
-Agent prompt: Analyze Google Research's retrospective on diabetic retinopathy screenings and the MedGemma 2 release. Extract partner screening metrics and independent validation mandates, distinguishing author claims from independent audits.
+Agent prompt: Review local installer configurations and packaging scripts to determine if disk-writing helpers execute under unprivileged user contexts, highlighting any unverified permissions or missing boundary conditions.
 
-- Google Research reports partner clinics in India, Thailand, and Australia have performed over one million diabetic retinopathy screenings using licensed deep learning models. [S2]
+- Raspberry Pi Imager 2.1.0 decouples privileged disk device input-output into a dedicated rpi-imager-writer helper process across Linux, Windows, and macOS. [S2]
 
-- Google released MedGemma 2, stating developers and health systems must independently validate foundation models prior to clinical use. [S2]
+### How did attackers use an engine diagnostic updater to spread?
 
-### Can embedded differentiable solvers clear transmission bottlenecks?
-
-[Listen at 2:40.174](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=160.174). Measured end: 3:37.541.
+[Listen at 3:20.553](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=200.553). Measured end: 3:48.716.
 
 Evidence: S3
 
-Idea: Run CANOS-PST and CANOS-Switch in offline simulation environments to measure solver outputs on identical network input snapshots without physical control intervention.
+Idea: Frame a defensive threat hypothesis auditing industrial diagnostic updater binaries and startup script registries against dated vendor notices.
 
-Agent prompt: Review DeepMind's CANOS-PST and CANOS-Switch research. Extract overload reductions on ARPA-E benchmarks, millisecond solve times, and operational limits preventing joint live deployment.
+Agent prompt: Query internal system inventories for versions and scheduled tasks matching the DEUTZ SerDia update tool, flagging matching file hashes or registry modifications while noting any gaps in endpoint visibility.
 
-- Transmission congestion costs exceeded 17 billion dollars in the United States in 2025 and an estimated 8.9 billion euros in Europe in 2024. [S3]
+- Microsoft observed the updater for SerDia diagnostic software writing beacons and startup scripts to customer devices beginning in early December 2026. [S3]
 
-- DeepMind reports CANOS-PST reduced line overloads by 31 percent across 29 transformers, and CANOS-Switch reduced overloads by 21 percent across 15 switches on synthetic networks modeled on ARPA-E data. [S3]
+### What does operational containment look like during a nuclear lab incident?
 
-### Does post-call sequence auditing reliably identify agent policy breaches?
-
-[Listen at 3:37.541](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=217.541). Measured end: 4:23.635.
+[Listen at 3:48.716](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=228.716). Measured end: 5:02.494.
 
 Evidence: S4
 
-Idea: Evaluate offline compliance harnesses on pairs of synthetic agent transcripts that hold verification and disclosure content constant while varying turn sequence.
+Idea: Establish clear operational criteria distinguishing precautionary service shutdowns from confirmed system compromises during critical infrastructure incidents.
 
-Agent prompt: Examine Ollive AI's integration of the Decisions API. Detail how session traces are audited retrospectively for compliance, avoiding real-time enforcement claims and omitting unsubstantiated accuracy percentages.
+Agent prompt: Draft an incident tracking checklist based on public agency notices that records operational downtime separate from confirmed data exfiltration, marking unresolved verification statuses clearly.
 
-- Ollive AI uses OpenAI's Decisions API for retrospective audits on completed agent session traces from logging frameworks. [S4]
+- UKAEA closed selected Microsoft services and suspended standard IT user access as a precautionary response to an ongoing cyber incident. [S4]
 
-### How does conversation paging change local MLX memory management?
+### How does conversation paging stop model re-evaluations on Mac?
 
-[Listen at 4:23.635](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=263.635). Measured end: 5:15.773.
+[Listen at 5:02.494](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=302.494). Measured end: 6:39.614.
 
 Evidence: S5
 
-Idea: Compare warm and cold prompt replay times on an identical synthetic chat file in Ollama v0.40.22, recording disk quotas and test repeats.
+Idea: Evaluate the memory and disk footprint tradeoffs of conversation paging mechanisms in local model inference workflows.
 
-Agent prompt: Inspect Ollama v0.40.22 release notes. Detail MLX conversation paging limits, eviction rules, and the exact 300 GB VRAM requirement stated for DeepSeek V4.1 Flash.
+Agent prompt: Analyze local runtime storage limits and checkpoint expiration policies for MLX chat sessions, reporting disk retention thresholds and potential eviction risks based on available system resources.
 
-- Ollama v0.40.22 introduced MLX conversation paging with 24-hour expiration, a 10 percent filesystem ceiling, and a 5 percent free space floor. [S5]
+- Ollama version 0.40.22 introduced an MLX conversation paging mechanism that bounds disk cache to 10% of the filesystem and expires inactive sessions after 24 hours. [S5]
 
-- Ollama release notes document that DeepSeek V4.1 Flash requires at least 300 GB of VRAM for local Apple hardware support. [S5]
+### Can neural networks untangle power grid bottlenecks in milliseconds?
 
-### What inventory steps counter the SerDia diagnostic updater breach?
-
-[Listen at 5:15.773](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=315.773). Measured end: 6:04.856.
+[Listen at 6:39.614](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=399.614). Measured end: 8:39.534.
 
 Evidence: S6
 
-Idea: Query enterprise software inventories for DEUTZ AG SerDia binaries, record unrecognized versions, and check findings against dated vendor advisories without assuming credentials were stolen.
+Idea: Test physics-informed differentiable solvers against synthetic grid topologies to evaluate millisecond power rerouting suggestions.
 
-Agent prompt: Synthesize Microsoft's report on the SerDia software updater breach. Detail the role of the agentic offensive framework, the targeted update infrastructure, the scope across hundreds of organizations, and safe inventory verification steps while noting absent strategic intelligence.
+Agent prompt: Compare simulated transmission line overload metrics produced by neural power flow solvers against baseline linear programming results, recording discrepancies in physical constraint satisfaction.
 
-- Microsoft reported an agentic offensive framework compromised the hosting service for DEUTZ AG's SerDia software updater to push credential-harvesting updates to endpoints across hundreds of organizations. [S6]
+- In synthetic transmission network tests with 29 phase-shifting transformers, CANOS-PST reduced total line overloads by 31% while executing orders of magnitude faster than conventional methods. [S6]
+
+### Can robot arms learn manipulation tasks without offline datasets?
+
+[Listen at 8:39.534](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=519.534). Measured end: 10:51.954.
+
+Evidence: S7
+
+Idea: Benchmark concurrent gradient stepping during real-time human teleoperation to evaluate policy convergence times from uninitialized weights.
+
+Agent prompt: Measure task completion percentages and cumulative human intervention time for mid-episode policy updates using a simulated bimanual environment, disclosing initial seed variations and baseline sample counts.
+
+- Live imitation achieved 88% to 100% success on seven bimanual robot tasks within 17 to 40 minutes of system startup starting from randomly initialized weights. [S7]
+
+### What does a million real-world clinical AI scans teach us?
+
+[Listen at 10:51.954](https://signalpirates.com/episodes/2026-12-15-signal-pirates-rundown/#t=651.954). Measured end: 13:15.474.
+
+Evidence: S8
+
+Idea: Assess clinical workflow integration requirements when transitioning screening models from batch lab benchmarks to point-of-care clinic visits.
+
+Agent prompt: Identify required clinical handoffs and nurse screening protocols for rapid on-site fundus image interpretation, documenting assumptions regarding patient referral adherence and infrastructure constraints.
+
+- Google reported that partner clinics across India, Thailand, and Australia have conducted over one million diabetic retinopathy screenings using licensed research models. [S8]
 
 ## Facts
 
-- Chelsea Finn and coauthors report live imitation updates policy weights concurrently with intervention collection and deploys new weights at every policy query. [S1]
-- The live imitation preprint reports reaching 88 to 100 percent success on seven bimanual tasks in 17 to 40 minutes from robot power-on. [S1]
-- Google Research reports partner clinics in India, Thailand, and Australia have performed over one million diabetic retinopathy screenings using licensed deep learning models. [S2]
-- Google released MedGemma 2, stating developers and health systems must independently validate foundation models prior to clinical use. [S2]
-- Transmission congestion costs exceeded 17 billion dollars in the United States in 2025 and an estimated 8.9 billion euros in Europe in 2024. [S3]
-- DeepMind reports CANOS-PST reduced line overloads by 31 percent across 29 transformers, and CANOS-Switch reduced overloads by 21 percent across 15 switches on synthetic networks modeled on ARPA-E data. [S3]
-- Ollive AI uses OpenAI's Decisions API for retrospective audits on completed agent session traces from logging frameworks. [S4]
-- Ollama v0.40.22 introduced MLX conversation paging with 24-hour expiration, a 10 percent filesystem ceiling, and a 5 percent free space floor. [S5]
-- Ollama release notes document that DeepSeek V4.1 Flash requires at least 300 GB of VRAM for local Apple hardware support. [S5]
-- Microsoft reported an agentic offensive framework compromised the hosting service for DEUTZ AG's SerDia software updater to push credential-harvesting updates to endpoints across hundreds of organizations. [S6]
+- Ollive AI reported that its system built with OpenAI's Decisions API achieved 8% higher accuracy in a customer pilot comparing rule evaluations against the customer's internal baseline. [S1]
+- Raspberry Pi Imager 2.1.0 decouples privileged disk device input-output into a dedicated rpi-imager-writer helper process across Linux, Windows, and macOS. [S2]
+- Microsoft observed the updater for SerDia diagnostic software writing beacons and startup scripts to customer devices beginning in early December 2026. [S3]
+- UKAEA closed selected Microsoft services and suspended standard IT user access as a precautionary response to an ongoing cyber incident. [S4]
+- Ollama version 0.40.22 introduced an MLX conversation paging mechanism that bounds disk cache to 10% of the filesystem and expires inactive sessions after 24 hours. [S5]
+- In synthetic transmission network tests with 29 phase-shifting transformers, CANOS-PST reduced total line overloads by 31% while executing orders of magnitude faster than conventional methods. [S6]
+- Live imitation achieved 88% to 100% success on seven bimanual robot tasks within 17 to 40 minutes of system startup starting from randomly initialized weights. [S7]
+- Google reported that partner clinics across India, Thailand, and Australia have conducted over one million diabetic retinopathy screenings using licensed research models. [S8]
 
 ## Analysis
 
-- Live imitation aims to reduce wall-clock training by streaming gradient updates during interventions, but reported speedups reflect preliminary author benchmarks rather than independent multi-lab replications. [S1]
-- Google's decade-long screening program demonstrates real-world clinical adoption via local partnerships, while new foundation models like MedGemma 2 still require independent local validation. [S2]
-- Embedded differentiable power flow solvers achieve millisecond inference in synthetic grid models, but real-world control room deployment requires joint coordination across transformers and switches. [S3]
-- Post-hoc trace inspection with the Decisions API provides retrospective detection of policy sequence violations but does not prevent live disclosure during active calls. [S4]
-- Disk-backed conversation paging reduces prompt recomputation latency during local model swaps while establishing strict storage and expiration boundaries. [S5]
-- The SerDia compromise highlights software updater infrastructure as an attack surface, demanding systematic asset inventory checks rather than unverified assumptions of compromise. [S6]
+- Enforcing sequence-level regulatory checks across LLM agent dialogues prevents unredacted data leakage that cannot be remedied by post-hoc user identification. [S1]
+- Isolating raw block device writing into an ephemeral privileged daemon preserves desktop accessibility layers while restricting attack surface on host operating systems. [S2]
+- Software supply chain intrusions leveraging trusted vendor diagnostic updaters bypass typical edge defenses by executing script redelivery via established administrative channels. [S3]
+- Instituting manual workarounds and precautionary network isolation during containment allows physical research facilities to remain safe while forensic assessments conclude. [S4]
+- Disk paging for local model context windows alleviates repetitive compute overhead when juggling large multi-turn sessions across constrained system memory. [S5]
+- Physics-constrained machine learning models offer millisecond grid topology adjustments, yet live deployment depends on coordinating heterogeneous substation controls beyond standalone PSTs. [S6]
+- Applying policy parameter updates concurrently with human intervention bypasses lengthy offline data gathering pipelines for physical manipulation tasks. [S7]
+- Real-world healthcare utility hinges on operationalizing immediate on-site reporting to support patient referral adherence rather than focusing purely on algorithmic classification accuracy. [S8]
 
 ## Actions
 
-- Inspect the authors' published live imitation experimental evaluation in a controlled laboratory or simulation setting, recording baseline parameters without claiming live results. [S1]
-- Conduct a nonclinical documentation audit of published validation metrics for medical foundation models without accessing patient archives or modifying clinical workflows. [S2]
-- Run CANOS-PST and CANOS-Switch in offline simulation environments to measure solver outputs on identical network input snapshots without physical control intervention. [S3]
-- Evaluate offline compliance harnesses on pairs of synthetic agent transcripts that hold verification and disclosure content constant while varying turn sequence. [S4]
-- Compare warm and cold prompt replay times on an identical synthetic chat file in Ollama v0.40.22, recording disk quotas and test repeats. [S5]
-- Query enterprise software inventories for DEUTZ AG SerDia binaries, record unrecognized versions, and check findings against dated vendor advisories without assuming credentials were stolen. [S6]
+- Verify conversational compliance by validating order-of-operation constraints in synthetic agent interaction tests before exposing live customer databases. [S1]
+- Test imaging workflows with the rpi-imager-writer helper to confirm elevated permissions are only prompted when starting a physical write. [S2]
+- Inspect endpoint startup folders and group policy script directories for indicators associated with the DeutzUpdateTool diagnostic update path. [S3]
+- Consult official UKAEA incident communication channels to confirm system availability status before relying on remote administrative portals. [S4]
+- Review MLX cache parameters in Ollama configuration files to ensure conversation checkpoint paging matches local disk quotas. [S5]
+- Perform offline simulations with synthetic grid datasets to assess whether automated switch configurations adhere to strict power flow physical limits. [S6]
+- Evaluate live teleoperation learning loops on baseline robotic manipulation benchmarks to quantify wall-clock time saved versus offline pretraining. [S7]
+- Audit clinical workflow handoffs to ensure point-of-care AI screening outputs route high-risk findings directly to specialist consultation queues. [S8]
 
 ## Open questions
 
-- Will live imitation maintain training stability when human interventions are intermittent or noisy across complex assembly tasks?
-- What formal validation frameworks will healthcare institutions adopt to audit published foundation model claims before clinical pilot testing?
-- How will differentiable grid solvers scale when simultaneously optimizing phase-shifting transformers and topology switches under dynamic contingency constraints?
-- What are the processing latency and cost bounds of running retrospective compliance audits across high-throughput production dialogue logs?
-- What specific file hashes and integrity verification routines did DEUTZ AG publish to validate legitimate SerDia updater components?
+- How reliably do rule-checking APIs generalize across unstructured, multi-speaker customer service transcripts with ambiguous intent?
+- Will industrial software updaters adopt cryptographically signed payload verification standards to curtail persistent supply chain abuse?
+- Can concurrent online robot policy updates remain stable when human corrections introduce noisy or conflicting trajectories?
 
 ## Topics
 
-- Live Imitation Policy Learning
-- Clinical AI Retrospective Validation
-- CANOS Differentiable Grid Solvers
-- Retrospective Decisions API Auditing
-- Ollama MLX Conversation Paging
-- SerDia Diagnostic Updater Supply Chain Attack
+- Decisions API
+- Raspberry Pi Imager
+- SerDia Diagnostic Updater
+- UKAEA Cyber Containment
+- Ollama MLX Paging
+- CANOS Grid Routing
+- Live Imitation Policy
+- Diabetic Retinopathy Screening
 
 ## Picks
 
-- Chelsea Finn and coauthors preprint describing live imitation with concurrent policy updates. [S1]
-- Google Research ten-year retrospective covering partner eye screenings and MedGemma 2 validation mandates. [S2]
-- DeepMind technical paper on CANOS-PST and CANOS-Switch differentiable power flow models. [S3]
-- Ollive AI case study on post-hoc transcript compliance auditing via the Decisions API. [S4]
-- Ollama v0.40.22 release notes specifying MLX conversation paging parameters and VRAM requirements. [S5]
-- Microsoft Threat Intelligence investigation into the DEUTZ AG SerDia updater compromise. [S6]
+- Formal CARE specifications paired with the Decisions API to enforce verifiable conversation sequencing in agent deployments. [S1]
+- The rpi-imager-writer architecture for isolating low-level block storage writing outside primary UI runtime boundaries. [S2]
+- Concurrent mid-episode weight deployment in live imitation to achieve physical bimanual policy mastery within minutes. [S7]
 
 ## Watchlist
 
-- Independent robotics laboratory replications measuring wall-clock policy training times. [S1]
-- Nonclinical research audits evaluating published performance benchmarks for MedGemma 2. [S2]
-- Offline grid studies testing unified multi-asset solvers that combine transformer and switch controls. [S3]
-- Benchmark studies evaluating accuracy and cost of retrospective sequence auditing on synthetic transcripts. [S4]
-- Workstation performance benchmarks comparing cold and warm replay latencies under local conversation paging. [S5]
-- Dated vendor bulletins detailing verified hashes and indicators for the SerDia diagnostic updater. [S6]
+- Adoption of zero-copy shared memory rings and privilege separation across developer disk flashing utilities. [S2]
+- Vendor patch timelines and hunting telemetry for compromised diagnostic software update channels. [S3]
+- Integration of differentiable AC power flow solvers into real-time transmission grid control rooms. [S6]
 
 ## Prompts
 
@@ -197,72 +215,124 @@ Agent prompt: Synthesize Microsoft's report on the SerDia software updater breac
 
 0:11.091 Abby: I'm Abby. Every day: AI, hardware hacks, rogue electronics, and something to try. Like and subscribe. Chapters and notes at Signal Pirates dot com.
 
-0:20.000 Carter: Today we examine Chelsea Finn's live imitation algorithm for bimanual robots, Google's ten-year retrospective on clinical diabetic retinopathy screening, and DeepMind's CANOS differentiable grid solvers.
+0:20.000 Carter: We've got eight things lined up. First is Ollive AI using OpenAI's Decisions API to flag when healthcare bots blab private IDs too early. Then Raspberry Pi Imager stripping root out of its main app, and Microsoft tracking an agentic campaign that hijacked DEUTZ engine updaters.
 
-0:33.820 Abby: Then we analyze Ollive AI's retrospective Decisions API audits, Ollama's disk-backed MLX conversation paging, and Microsoft's investigation into the DEUTZ SerDia diagnostic updater compromise.
+0:39.015 Abby: We've also got the UK Atomic Energy Authority's precautionary IT restrictions, Ollama's inactive chats, DeepMind's simulated grid routing, a robotics preprint about learning from live interventions, and Google's account of its eye-screening research.
 
-0:46.859 Carter: Chelsea Finn and coauthors released a preprint proposing live imitation, arguing policy training can happen in minutes rather than days by ditching offline demonstration phases.
+0:55.655 Abby: In a healthcare call, reading out an insurance member ID before confirming who is on the line cannot be undone by verifying them two minutes later.
 
-0:58.618 Abby: The core mechanism is concurrent execution: the system computes gradient updates simultaneously alongside online intervention collection, pushing the newly updated weights to the robot at every policy query mid-episode.
+1:05.513 Carter: That sequence failure was the core of Ollive AI's recent demonstration. Mohit Goyal, their co-founder and CTO, framed it around liability: if an automated agent discloses protected records to the wrong person, the provider owns that exposure.
 
-1:12.579 Carter: Across nine physical bimanual tasks starting from random initialization, the authors report live imitation, with optional reinforcement learning, reaching 88 to 100 percent success on seven tasks within 17 to 40 minutes of power-on.
+1:23.033 Abby: They are using their CARE specification alongside OpenAI's Decisions API, plugged into logging tools like Langfuse and Braintrust, to evaluate each conversation turn against regulatory limits and customer contracts.
 
-1:29.975 Abby: That sounds fast. But these are the authors' results; we don't have an independent replication here. I'd start by checking their published setup and trying the same task in an isolated simulation. Does the clock still look that good? That's a proposed check, not something we've run.
+1:37.673 Carter: In that demo, the system caught the disclosure at the fourth turn. Then a developer pulled that flag into Codex, patched the prompt to enforce caller verification first, and ran three simulated calls to confirm the fix held.
 
-1:46.869 Carter: Google Research published a ten-year retrospective on their 2016 JAMA study, tracing deep learning for diabetic retinopathy detection from an initial research algorithm to partner deployments.
+1:52.713 Abby: Goyal also reported a pilot where translating a client's internal checks into this setup yielded an eight percent improvement in evaluation accuracy over the client's existing baseline, surfacing several potential compliance violations.
 
-1:59.233 Abby: Google reports that licensed clinic partners in India, Thailand, and Australia have conducted over one million patient screenings using fundus photography, with specialist referrals coordinated on site.
+2:07.433 Carter: Three simulated runs and a single pilot claim are still very narrow proof points for production liability, especially where conversational phrasing varies widely.
 
-2:11.847 Carter: Alongside this review, Google announced MedGemma 2 for agentic workflows, explicitly underscoring that health systems must independently validate foundation models prior to clinical adoption.
+2:18.073 Abby: If a team wants to evaluate whether an API-based monitor reliably catches temporal order errors, a clean experiment would be to generate a benchmark of synthetic conversation transcripts with controlled step-order swaps, specifically placing sensitive disclosures before and after simulated credential checks.
 
-2:24.941 Abby: A million screenings is a big deployment. But those are Google's figures. I'd compare the published validation reports: what cameras and populations did they test, and where are the gaps? That's a document review, not a patient-care decision.
+2:37.513 Carter: If the rule evaluator misses out-of-order disclosures in those synthetic logs at anything above a zero percent tolerance, relying on it as a gate for compliance guarantees would be premature.
 
-2:40.174 Carter: DeepMind introduced CANOS-PST and CANOS-Switch to address transmission line congestion, which cost 17 billion dollars in the United States in 2025 and an estimated 8.9 billion euros in Europe in 2024.
+2:49.833 Carter: Raspberry Pi Imager no longer needs its whole interface to run as administrator. A helper handles the actual write to the card.
 
-2:55.752 Abby: Both architectures couple a graph neural network with an embedded differentiable power flow solver to predict physically valid network adjustments in milliseconds rather than relying on slow generator rescheduling.
+2:58.793 Abby: On Linux, Imager itself refuses to run as root from a file or folder another user could change. The helper has a separate timeout. It exits if no client connects within thirty seconds.
 
-3:08.363 Carter: On synthetic ARPA-E benchmark grids, CANOS-PST reduced line overloads by 31 percent across 29 transformers, while CANOS-Switch reduced line overloads by 21 percent across 15 substation switches.
+3:11.673 Carter: That gives me two things to check when a write fails: where I launched Imager from, and whether I reached the write step that starts the helper.
 
-3:23.646 Abby: But a control room has to juggle switches and transformers together. These models handle them separately. I'd keep the trial offline: give each solver the same network snapshot, then compare its time and remaining overloads.
+3:20.553 Abby: Field Effect first reported the campaign involving the SerDia diagnostic updater. Microsoft described initial beacons on December second and wider distribution on December third.
 
-3:37.541 Carter: Ollive AI detailed their compliance architecture, using OpenAI's Decisions API and Codex to conduct retrospective audits on completed session logs from platforms like Langfuse and Braintrust.
+3:32.233 Carter: Which shop machines had the software in the first place? That's where I'd start.
 
-3:51.124 Abby: In a healthcare support scenario, the system flagged a trace where an agent stated a member identification number on turn four before confirming caller identity, highlighting out-of-order execution.
+3:37.276 Abby: I'd compare those machines' update histories with the dated indicators. The report describes theft across the campaign. It takes local evidence to say what happened on any one workstation.
 
-4:03.376 Carter: So if the agent has already said the number, this can't unsay it. It's checking the finished conversation, not stopping a live call.
+3:48.716 Carter: The United Kingdom Atomic Energy Authority has cut user access to its IT systems and taken several Microsoft services offline following a cyber security incident that began last week.
 
-4:12.052 Abby: That's the distinction. I'd make two synthetic transcripts with the same verification and disclosure, just in opposite order. Does the audit flag the wrong order? That's the proposed test.
+4:02.494 Abby: UKAEA states that the incident is contained and that recovery work has been underway since Friday, December 11th, across its sites in Culham, South Yorkshire, West Burton, and Cumbria. Operational activities remain safe, with staff relying on non-IT procedures for in-person tasks while the full scope of the disruption is evaluated.
 
-4:23.635 Carter: Ollama version 0.40.22 introduced disk-backed conversation paging for its MLX runtime on Apple hardware, mitigating prompt reprocessing after model swapping.
+4:25.854 Carter: The authority emphasizes that cutting user access and closing cloud services were precautionary steps recommended by external guidance to protect systems during recovery. However, the precise nature of the compromise and the timeline for restoring access have not yet been disclosed.
 
-4:36.182 Abby: The release sets specific boundary rules: cached inactive sessions expire after 24 hours, paging consumption cannot exceed 10 percent of filesystem space, and Ollama preserves at least 5 percent free disk.
+4:45.054 Abby: For security teams managing critical infrastructure, this reinforces the need for predefined operational criteria that separate containment shutdowns from confirmed compromises, ensuring physical site safety can continue without dependency on enterprise IT.
 
-4:50.668 Carter: The update also added local Apple hardware support for DeepSeek V4.1 Flash, listing an explicit requirement of at least 300 GB of VRAM for the mixture-of-experts model.
+5:02.494 Abby: Ollama's MLX runtime is doing virtual memory swap for conversation checkpoints now.
 
-5:02.973 Abby: I'd replay the same synthetic chat cold, then warm, and time both. Keep the model and settings fixed, repeat it, and record the disk limits. Then we'd have a comparison instead of a guess.
+5:08.254 Carter: Wait, actual paging? So when I unload a model or restart the daemon, I don't have to sit there listening to my laptop fans scream while it re-ingests thirty thousand tokens of prompt history?
 
-5:15.773 Carter: Microsoft Threat Intelligence reported that an agentic offensive framework compromised the hosting service for DEUTZ AG's SerDia engine diagnostic update infrastructure.
+5:20.734 Abby: It writes the state to disk, expires it after twenty-four hours, and caps itself at ten percent of the filesystem while keeping at least five percent free.
 
-5:26.651 Abby: The attackers pushed an adaptive series of malicious updates designed to harvest and exfiltrate credentials across endpoints spanning hundreds of targeted organizations.
+5:30.174 Carter: Which sounds reasonable until you look three paragraphs down the release notes, where they added DeepSeek V4.1 Flash on Apple hardware. Multimodal MoE, one-million-token window, minimum three hundred gigs of VRAM. Recommending a five-hundred-and-twelve-gig Mac Studio.
 
-5:36.905 Carter: Microsoft's public evidence documents the delivery of malicious payloads across those targeted endpoints, but it does not establish that credentials were confirmed stolen from every single organization.
+5:50.574 Abby: Paging a deep context checkpoint from a three-hundred-gigabyte MoE onto an internal SSD would chew through flash write cycles faster than a torrent client.
 
-5:49.334 Abby: Defenders should not make assumptions about exposure. I'd start with one boring question: do we have SerDia anywhere? Check the inventory. Put the machines where you can't tell in a separate column. Then compare what you found with dated vendor guidance.
+6:00.494 Carter: I mean, fuck, at what context length does reading serialized cache off NVMe even beat just re-evaluating the prompt on unified memory? If I have a twenty-thousand-token buffer, sequential disk read plus deserialization might actually lose to MLX prompt processing.
 
-6:04.856 Carter: We are watching for independent replications of live imitation, nonclinical evaluations of MedGemma 2 documentation, and unified solvers that handle grid switches and transformers simultaneously.
+6:19.534 Abby: That's measurable. Take a synthetic prompt, scale it from four thousand to a hundred thousand tokens on an M-series box, and record the crossover point where disk restore latency drops below re-compute time. If prompt re-eval stays faster past thirty thousand tokens, the paging defaults are burning NAND for nothing.
 
-6:17.958 Abby: Visit Signal Pirates dot com for the notes. Talk soon.
+6:39.614 Carter: Seventeen billion dollars in U.S. grid congestion last year, and Europe burned nearly nine billion euros doing the exact same thing: paying expensive generators to throttle up on one side of a bottleneck and curtail clean power on the other, just because a transmission wire is running hot.
+
+6:58.814 Abby: Because alternating current doesn't behave like packet routing. Power distributes according to the physics of the entire network at once. If an operator wants to steer juice onto empty neighboring lines using phase-shifting transformers or substation switches, traditional AC optimizers are two to three orders of magnitude too slow to search those combinatorial trees while the dispatch clock is ticking.
+
+7:24.334 Carter: So DeepMind embedded a differentiable power flow solver directly inside a graph neural network. That yields CANOS-PST for phase angles and CANOS-Switch for substation topology. In realistic simulations, they spit out physically valid routing predictions in milliseconds instead of waiting on iterative solvers.
+
+7:45.294 Abby: And against the synthetic ARPA-E competition grids, the performance holds: CANOS-PST cut line overloads by thirty-one percent, matching the accurate benchmark, while CANOS-Switch hit twenty-one percent, doubling the fast heuristic. But look at the seam. They trained them completely separately. One touches transformers, one flips switches. In an actual control room, you never adjust phase angles in a silo while another desk reroutes busbars.
+
+8:15.454 Carter: Right, so that's the obvious experiment. Pull the public ARPA-E synthetic grid models, wire the differentiable flow solver into a unified action space, and test co-optimizing switch states and phase shifters on the same bottleneck. If joint search blows past the millisecond budget or gets trapped in unstable local minima, we'll know immediately why they kept them apart.
+
+8:39.534 Abby: Forget collecting fifty demonstrations, saving them to disk, and running overnight batch training. A team just strapped an operator into a bimanual teleop rig, initialized a policy with purely random weights, and started updating parameters mid-trajectory.
+
+8:55.774 Carter: Wait, mid-episode? The robot acts, the human intervenes, and the very next query pulls freshly stepped weights while the gripper is still moving?
+
+9:05.614 Abby: Every single query gets the latest weights. They call it live imitation. Across nine real-world bimanual tasks, it reached eighty-eight to a hundred percent success on seven of them within seventeen to forty minutes from cold power-on.
+
+9:21.314 Carter: Seventeen minutes from uninitialized silicon to reliable bimanual manipulation? That is offensively direct. We spend weeks curating offline demonstration datasets, and half the time the bottleneck was just the training pipeline taking a nap between rollouts.
+
+9:38.754 Abby: On three of their four comparison tasks, it hit high success before the prior methods even finished offline pretraining to begin online learning. And when live imitation did go head-to-head on wall-clock time, it beat prior human-in-the-loop and RL setups by twelve to twenty-five percentage points.
+
+9:57.234 Carter: What happens when you can't teleoperate smoothly enough to correct a bad move in real time?
+
+10:03.074 Abby: That was their limit. On the two hardest tasks, human corrections were too tricky, so they had to use the live imitation data to seed residual reinforcement learning—still zero offline pretraining, but it took up to an hour to reach sixty-three to sixty-nine percent.
+
+10:20.754 Carter: I want to benchmark this on our bimanual setup. Hook the leader arms up, run concurrent gradient steps from pure noise, and see where the stability boundary is. If the policy latency stays low enough that you don't feel the weight update shudder through the rig, there's no reason to ever train offline again.
+
+10:40.514 Abby: If you don't tune that step size, you're not an expert demonstrator—you're just acting as a human shock absorber for gradient explosions.
+
+10:48.914 Carter: I'll keep a thumb hovering over the e-stop.
+
+10:51.954 Abby: Diabetic retinopathy puts over four hundred million people at risk of preventable, irreversible blindness, and more than half of them live in the Asia-Pacific region, where eye specialists are in critically short supply. Ten years after Google Research published their 2016 JAMA paper, their licensed model has crossed one million clinical screenings across India, Thailand, and Australia.
+
+11:16.834 Carter: The 2016 benchmark showed a convolutional neural network trained on one hundred twenty-eight thousand images could detect referable diabetic retinopathy on par with fifty-four ophthalmologists across nearly twelve thousand validation scans. But that was in a controlled setting. Google noted in Nature Medicine that scaling through partners like Aravind Eye Care System and Rajavithi Hospital showed real-world usefulness hinges on partnerships, workflows, and trust.
+
+11:48.194 Abby: Because the operational change happens right in the exam room. In these deployments, a nurse takes a fundus photograph and the software flags signs of disease during that same appointment rather than weeks later. Google notes that immediate referral could potentially result in better patient adherence, while letting specialists spend their time on patients who require treatment.
+
+12:11.314 Carter: The administrative friction doesn't disappear just because the inference is fast, though. Dr. Paisan Ruamviboonsuk at Rajavithi Hospital noted that while primary teams across Thai regions now have hands-on experience, the next essential step for sustainability is integrating the screening tool directly into nationwide Hospital Information Systems. Without that, you risk fragmenting patient records.
+
+12:38.354 Abby: If a health informatics team wants to assess whether a point-of-care screening pipeline is actually ready for deployment before putting it in front of patients, what is a safe way to test that?
+
+12:49.794 Carter: They could run a simulated clinic workflow using public retinal image datasets paired with synthetic patient queues in a staging environment, measuring the end-to-end transit time from image capture to an automated referral alert in the sandbox electronic health record. If the simulation still requires primary staff to manually bridge disconnected systems, the clinical bottleneck hasn't actually been solved.
+
+13:15.474 Carter: We're keeping an eye on whether industrial tool vendors start signing and isolating their update pipelines, and watching how fast local inference engines follow Ollama into bounded disk paging.
+
+13:27.874 Abby: Remember that diagnostic updater showed why blind trust hurts. The notes are at Signal Pirates dot com. Talk soon.
 
 ## Sources
 
-- [S1] Chelsea Finn and coauthors: Live Imitation: Robot Learning in Minutes (2026-12-10) <https://arxiv.org/abs/2612.16126v1>
+- [S1] Ollive AI keeps agents in check with the Decisions API and Codex (2026-12-14) <https://openai.com/business/customer-stories/ollive-ai-decisions-api/>. vendor_report, HTML paragraphs 1-21 (excluding navigation and footer)
 
-- [S2] 10 years: From a landmark paper to one million AI eye screenings (2026-12-11) <https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/>
+- [S2] Raspberry Pi Imager v2.1.0 (2026-12-14) <https://github.com/raspberrypi/rpi-imager/releases/tag/v2.1.0>. release, JSON Pointer /body
 
-- [S3] Easing power grid congestion (2026-12-11) <https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/>
+- [S3] Agentic offensive framework used in software supply chain attack affecting hundreds | Microsoft Security Blog (2026-12-14) <https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/>. vendor_report, CSS p (retained affected-product and mitigation sentences)
 
-- [S4] Ollive AI keeps agents in check with the Decisions API and Codex (2026-12-14) <https://openai.com/business/customer-stories/ollive-ai-decisions-api>
+- [S4] Temporary IT disruption: 15 December update | UKAEA Fusion Energy (2026-12-15) <https://www.ukaea.org/news/incident-update-15/>. agency_notice, CSS meta[name="description"], meta[property="og:description"], p (retained public-impact paragraphs); document https://www.ukaea.org/news/incident-update-15/
 
-- [S5] Ollama v0.40.22 (2026-12-05) <https://github.com/ollama/ollama/releases/tag/v0.40.22>
+- [S5] https://github.com/ollama/ollama/releases/tag/v0.40.22 (2026-12-05) <https://github.com/ollama/ollama/releases/tag/v0.40.22>. release, JSON Pointer /body
 
-- [S6] Agentic offensive framework used in software supply chain attack affecting hundreds (2026-12-14) <https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/>
+- [S6] https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/ (2026-12-11) <https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/>. vendor_report, HTML paragraphs 1-16 (excluding navigation and footer)
+
+- [S7] https://arxiv.org/abs/2612.16126v1 (2026-12-10) <https://arxiv.org/abs/2612.16126v1>. preprint, CSS blockquote.abstract
+
+- [S8] https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/ (2026-12-11) <https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/>. vendor_report, HTML paragraphs 1-21 (excluding navigation and footer)
+
+- [S2] [Structured source](https://api.github.com/repos/raspberrypi/rpi-imager/releases/tags/v2.1.0), JSON Pointer /body
+
+- [S5] [Structured source](https://api.github.com/repos/ollama/ollama/releases/tags/v0.40.22), JSON Pointer /body

@@ -1,14 +1,24 @@
 [
   {
-    "id": "2026-12-15-signal-pirates-rundown",
-    "title": "Episode 1: Can a Robot Arm Learn in Minutes? Six Stories From the Workbench",
-    "date": "2026-12-15",
-    "episode_number": 1
-  },
-  {
     "id": "2026-12-16-signal-pirates-multi",
     "title": "Episode 2: Tracking Targets, Mineral Sensors, and Agent Workflows",
     "date": "2026-12-16",
     "episode_number": 2
+  },
+  {
+    "id": "2026-12-15-signal-pirates-rundown",
+    "title": "Episode 1: Decisions API, Imager Privilege Splits, and Operational Guardrails",
+    "date": "2026-12-15",
+    "youtube_id": "JiZEz6-JBUg",
+    "episode_number": 1,
+    "publication": {
+      "published_at": "2026-12-17T02:39:34.039016+00:00",
+      "late": true
+    },
+    "reconstruction": {
+      "edition_date": "2026-12-15",
+      "source_cutoff_at": "2026-12-15T05:00:00-06:00",
+      "notice": "Historical reconstruction published late. The edition date labels the original source window, not an airing at 06:00."
+    }
   }
 ]
