@@ -12,7 +12,7 @@ Signal Pirates is a two-host podcast from DarkCode Labs and haKC Radio. Each edi
 
 ## Episode archive
 
-- [Episode 2: Tracking Targets, Mineral Sensors, and Agent Workflows](episodes/2026-12-16-signal-pirates-multi/README.md) (2026-12-16)
+- [Episode 2: The Frontier Gap, Wet Labs, and Physical Pokes](episodes/2026-12-16-signal-pirates-multi/README.md) (2026-12-16)
 - [Episode 1: Decisions API, Imager Privilege Splits, and Operational Guardrails](episodes/2026-12-15-signal-pirates-rundown/README.md) (2026-12-15)
 - [Episode 3: Systems, Stacks, and Shared Busses](episodes/2026-12-14-signal-pirates-multi/README.md) (2026-12-14)
 
